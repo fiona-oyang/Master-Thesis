@@ -1,7 +1,7 @@
 # Master-Thesis
 # Reproducibility Repository: Airbnb and Rental Markets in Berlin and Munich
 
-This repository contains the data-processing, empirical-analysis, robustness, sensitivity, and visualization code used for a master's thesis examining the relationship between Airbnb activity and rental-market outcomes in Berlin and Munich.
+This repository contains the data-processing, empirical-analysis, robustness, sensitivity, and visualization code used for my master's thesis examining the relationship between Airbnb activity and rental-market outcomes in Berlin and Munich.
 
 The empirical analysis uses Airbnb listing snapshots from the second and third quarters of 2025 together with rental-market, housing-stock, spatial, demographic, building-age, and regulatory data. The analysis is observational and the estimated relationships are interpreted as associations rather than causal effects.
 
@@ -209,6 +209,6 @@ Additional geospatial dependencies are required by selected scripts.
 
 ## Citation and use
 
-This repository accompanies a master's thesis and is intended primarily to document and reproduce the empirical workflow.
+This repository accompanies my thesis and is intended primarily to document and reproduce the empirical workflow.
 
 External datasets remain subject to the terms, licences, and attribution requirements of their respective data providers.
