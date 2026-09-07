@@ -49,10 +49,11 @@ canonical scripts.
 
 ## Verification
 
-File sizes and SHA-256 checksums may be recorded in this manifest for the final
-submitted data package. A checksum provides a way to verify that the file
-supplied with the thesis is byte-for-byte identical to the file used for the
-analysis.
+The complete submitted data package is accompanied by a machine-readable
+inventory of file sizes and SHA-256 checksums in
+[`data_package_checksums.csv`](data_package_checksums.csv).
 
-A machine-readable copy of the file sizes and SHA-256 checksums is available
-in [`data_package_checksums.csv`](data_package_checksums.csv).
+The checksum file records the exact filename, human-readable file size, byte
+size, and SHA-256 hash for each file in the separately supplied data package.
+These hashes can be used to verify that the supplied files are byte-for-byte
+identical to the files used for the analysis.
