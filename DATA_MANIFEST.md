@@ -53,3 +53,6 @@ File sizes and SHA-256 checksums may be recorded in this manifest for the final
 submitted data package. A checksum provides a way to verify that the file
 supplied with the thesis is byte-for-byte identical to the file used for the
 analysis.
+
+A machine-readable copy of the file sizes and SHA-256 checksums is available
+in [`data_package_checksums.csv`](data_package_checksums.csv).
