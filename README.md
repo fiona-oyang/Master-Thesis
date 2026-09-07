@@ -189,6 +189,9 @@ Where redistribution of an external source dataset is restricted or impractical,
 the repository documents the relevant source and provenance rather than embedding
 the dataset itself.
 
+A complete inventory of the separately supplied input datasets and their
+provenance is provided in [`DATA_MANIFEST.md`](DATA_MANIFEST.md).
+
 ## Reproducibility notes
 
 The repository distinguishes between:
