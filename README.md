@@ -1,7 +1,7 @@
 # Master-Thesis of Fiona Oyang (7307512)
 # Chair: Statistics & Business Analytics
 # Submission date: 30.09.2026
-# Reproducibility Repository: Airbnb and Rental Markets in Berlin and Munich
+# Reproducibility Repository: Airbnb's Impact on Rental Markets in Berlin and Munich
 
 This repository contains the data-processing, empirical-analysis, robustness, sensitivity, and visualization code used for my master's thesis examining the relationship between Airbnb activity and rental-market outcomes in Berlin and Munich.
 
@@ -172,7 +172,22 @@ main and robustness analyses
 10_figures.py
 ```
 
-Some scripts depend on additional source datasets described in the thesis and stored alongside the repository data where redistribution is permitted.
+## Data availability
+
+The large source and intermediate datasets required to execute the analytical
+pipeline are not stored in this GitHub repository. In particular, several raw
+InsideAirbnb listing and review files exceed the practical file-size limits for
+browser-based GitHub uploads.
+
+This repository therefore contains the canonical processing and analysis code,
+while the corresponding data package is supplied separately with the master's
+thesis. The Python scripts retain the exact filenames expected by the analytical
+workflow so that the analyses can be reproduced once the separately supplied
+input files are placed in the working directory.
+
+Where redistribution of an external source dataset is restricted or impractical,
+the repository documents the relevant source and provenance rather than embedding
+the dataset itself.
 
 ## Reproducibility notes
 
