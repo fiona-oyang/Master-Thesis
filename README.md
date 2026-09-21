@@ -5,7 +5,7 @@
 
 This repository contains the data-processing, empirical-analysis, robustness, sensitivity, and visualization code used for my master's thesis examining the relationship between Airbnb activity and rental-market outcomes in Berlin and Munich.
 
-The empirical analysis uses Airbnb listing snapshots from the second and third quarters of 2025 together with rental-market, housing-stock, spatial, demographic, building-age, and regulatory data. The analysis is observational and the estimated relationships are interpreted as associations rather than causal effects.
+The empirical analysis uses Airbnb listing snapshots from the second and third quarters of 2025 together with rental-market, housing-stock, spatial, demographic, building-age, and regulatory data. Inside Airbnb snapshots released after the analytical data cut-off were not incorporated into the thesis. The empirical analysis was finalised using the June and September 2025 snapshots specified in the study design. The analysis is observational and the estimated relationships are interpreted as associations rather than causal effects.
 
 ## Research scope
 
