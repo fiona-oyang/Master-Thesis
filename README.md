@@ -1,6 +1,6 @@
 # Master-Thesis of Fiona Oyang (7307512)
 # Chair: Statistics & Business Analytics
-# Submission date: 30.09.2026
+# Submission date: 06.10.2026
 # Reproducibility Repository: Airbnb's Impact on Rental Markets in Berlin and Munich
 
 This repository contains the data-processing, empirical-analysis, robustness, sensitivity, and visualization code used for my master's thesis examining the relationship between Airbnb activity and rental-market outcomes in Berlin and Munich.
