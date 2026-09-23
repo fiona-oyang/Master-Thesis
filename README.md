@@ -18,7 +18,7 @@ The analysis evaluates six hypotheses concerning:
 * the role of professional Airbnb hosts; and
 * the relationship between regulation and observed Airbnb effects.
 
-Berlin is primarily analysed at Ortsteil level, while Munich is analysed at Stadtbezirk level. Additional spatial resolutions are used for selected robustness analyses.
+Berlin is primarily analysed at Ortsteil level, while Munich is analysed at district level.
 
 ## Repository structure
 
@@ -65,6 +65,9 @@ The principal scripts are ordered broadly according to the analytical workflow.
 
 * `06b_berlin_property_composition_robustness.py`
   Examines robustness to local property and housing-stock composition.
+
+* `06c_h1_migration_sensitivity.py`
+  Conducts supplementary H1 sensitivity analyses for Berlin and Munich by conditioning separately on external and internal net migration. 
 
 * `07_inference_diagnostics.py`
   Contains the principal inference and diagnostic procedures, including multiple-testing adjustments, residual spatial-autocorrelation diagnostics, spatially robust inference, omitted-variable sensitivity, and influence analyses.
@@ -133,6 +136,14 @@ Building-age composition variables for Berlin and Munich are constructed from th
 
 The corresponding preprocessing is incorporated into `08a_price_missingness_and_hedonic.py`. The derived Berlin Planungsraum and Munich quarter building-age GeoJSON files are intermediate outputs rather than independent source datasets.
 
+### H1 migration sensitivity
+
+The supplementary H1 migration sensitivity uses official Berlin population and migration workbooks for June and September 2025 and official Munich 2025 district migration statistics.
+
+For Berlin, `Bevölkerungsentwicklung Berlin Juni 2025.xlsx` and `Bevölkerungsentwicklung Berlin September 2025.xlsx` provide district-level internal and external net-migration balances. `06c_h1_migration_sensitivity.py` converts these balances to rates per 1,000 residents using mean beginning- and end-of-month population and assigns the district rates to the corresponding Ortsteile.
+
+For Munich, `Munich_migration_2025_by_district.xlsx` is a prepared input based on the official table `Wanderungsziffern 2025 nach Staatsangehörigkeit in den Stadtbezirken Münchens.pdf`. The published internal and external migration rates are used directly. Total migration is not used in the sensitivity analysis.
+
 ## Main execution order
 
 A simplified execution sequence is:
@@ -167,6 +178,7 @@ main and robustness analyses
 05_extended_h1_h2_h3_robustness.py
 06a_berlin_planungsraum_robustness.py
 06b_berlin_property_composition_robustness.py
+06c_h1_migration_sensitivity.py
 07_inference_diagnostics.py
 
 10_figures.py
@@ -209,7 +221,7 @@ The repository preserves the exact analytical specifications used for the thesis
 
 The dataset consists primarily of two 2025 cross-sectional Airbnb snapshots rather than a longitudinal panel. Consequently, the empirical results are interpreted as conditional associations and not as causal estimates.
 
-The analysis includes heteroskedasticity-robust inference, spatial-autocorrelation diagnostics, spatially robust standard errors, multiple-testing adjustments, omitted-variable sensitivity analysis, influence diagnostics, and additional outcome and specification robustness checks.
+The analysis includes heteroskedasticity-robust inference, spatial-autocorrelation diagnostics, spatially robust standard errors, multiple-testing adjustments, omitted-variable sensitivity analysis, influence diagnostics, observed migration and purchase-price sensitivity analyses, and additional outcome and specification robustness checks.
 
 The Airbnb nightly-price sensitivity analysis uses hedonic regression to address missing price observations. Observed prices are retained where available, while model predictions are used only for missing values in the hedonic full-sample revenue analysis.
 
