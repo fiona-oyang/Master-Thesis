@@ -4435,7 +4435,6 @@ coefficient_plot(
     output_file="H4_LTR_regime_interactions_Berlin_Munich.pdf",
 )
 
-"""The following code generates images that portray the migration development of Berlin across districts and compares June and September 2025 migration with each other. The Munich migration is only annual and therefore a cross-sectional presentation."""
 
 # =============================================================================
 # SUPPLEMENTARY FIGURE:
