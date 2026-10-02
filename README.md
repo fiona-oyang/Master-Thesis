@@ -217,6 +217,8 @@ Where an exact historical transformation could not be recovered, this is stated 
 
 The repository preserves the exact analytical specifications used for the thesis. Historical exploratory notebooks and superseded scripts are excluded when their relevant functionality has been incorporated into the canonical workflow.
 
+Google Colab note. Each Colab runtime uses an isolated temporary file system. When scripts are executed in separate Colab sessions, generated intermediate files required by downstream scripts must therefore be downloaded from the preceding session and uploaded to the subsequent session. Alternatively, the scripts can be executed sequentially in a shared local working directory, in which case generated outputs remain available to downstream scripts.
+
 ## Methodological notes
 
 The dataset consists primarily of two 2025 cross-sectional Airbnb snapshots rather than a longitudinal panel. Consequently, the empirical results are interpreted as conditional associations and not as causal estimates.
