@@ -34,6 +34,7 @@ the listed inputs and repository code.
 | `Zensus2022_Baujahr_JZ_100m-Gitter.csv` | Raw external data | Zensus 2022 | `08a_price_missingness_and_hedonic.py` | Yes | 100 m grid building-age data |
 | `lor_planungsraeume_2021.geojson` | Raw/external geospatial input | Berlin LOR spatial boundaries | Berlin spatial preprocessing and robustness scripts | Yes | Planungsraum boundaries |
 | `München_viertel.geojson` | Raw/external geospatial input | Munich spatial boundaries | Munich/Zensus preprocessing | Yes | Munich quarter polygons |
+| `berlins_bezirke_bezirksgrenzen.geojson` | Raw/external geospatial input | Berlin spatial boundaries | 10_figures.py | Yes | Munich quarter polygons |
 
 ## Classification
 
